@@ -1,0 +1,9 @@
+# Generated monitoring logs
+website-health.log
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
